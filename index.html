@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <title>Unit Converter</title>
+  </head>
+  <body>
+    <div class="converter-container">
+      <h1 class="tool-heading">Units Converter</h1>
+      <div class="input-group">
+        <div class="input-row">
+          <label for="category">Category:</label>
+          <select id="category">
+            <option value="length">Length / Distance</option>
+            <option value="weight">Weight / Mass</option>
+            <option value="temperature">Temperature</option>
+            <option value="volume">Volume</option>
+            <option value="area">Area</option>
+            <option value="speed">Speed</option>
+          </select>
+        </div>
+        <div class="input-row">
+          <label for="fromUnit">From:</label>
+          <select id="fromUnit"></select>
+        </div>
+        <div class="input-row">
+          <label for="inputValue">Value:</label>
+          <input type="number" id="inputValue" placeholder="Enter value" />
+        </div>
+        <div class="input-row">
+          <label for="toUnit">To:</label>
+          <select id="toUnit"></select>
+        </div>
+      </div>
+      <div class="result-section">
+        <p id="result-label" class="result-label"></p>
+        <p id="result" class="result">0</p>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
